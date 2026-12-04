@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión — Catálogo de Maquetas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="pagina-principal">
+        <header class="encabezado-principal" id="cuadro-tienda-maquetas">
+            <div class="encabezado-contenido">
+                <h1 class="titulo-sitio">Tienda Maquetas</h1>
+                <p class="subtitulo-sitio">Control de acceso y catálogo disponible</p>
+            </div>
+        </header>
+
+        <main class="container" id="app-contenedor">
+            <div id="mensaje-interfaz" class="alerta oculto" role="alert" aria-live="polite"></div>
+
+            <section id="vista-login">
+                <h2 class="titulo-login">Iniciar sesión</h2>
+
+                <div id="tarjeta-sesion-cerrada" class="tarjeta-aviso oculto" role="status" aria-live="polite">
+                    <h3 id="titulo-sesion-cerrada">Sesión cerrada</h3>
+                    <p id="texto-sesion-cerrada">Tu sesión se cerró o caducó por tiempo de inactividad.</p>
+                    <button type="button" id="btn-ocultar-aviso-sesion" class="btn-secundario">
+                        Entendido
+                    </button>
+                </div>
+
+                <form id="form-login" novalidate>
+                    <div class="campo-formulario">
+                        <label for="correoe">Correo electrónico:</label>
+                        <input type="email" id="correoe" name="correoe" autocomplete="email" required>
+                    </div>
+
+                    <div class="campo-formulario">
+                        <label for="password">Contraseña:</label>
+                        <input type="password" id="password" name="password" autocomplete="current-password" required>
+                    </div>
+
+                    <button type="submit" id="btn-login" class="btn-primario">
+                        Iniciar sesión
+                    </button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script/api.js"></script>
+    <script src="script/login.js"></script>
+</body>
+</html>

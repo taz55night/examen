@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Maquetas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Overlay de bloqueo a pantalla completa por Error 400 / sesión caducada -->
+    <div id="overlay-bloqueo-400" class="overlay-bloqueo oculto" role="dialog" aria-modal="true" aria-labelledby="titulo-bloqueo-400">
+        <div id="tarjeta-bloqueo-400" class="tarjeta-bloqueo">
+            <span class="badge-error-400">ERROR 400</span>
+            <h2 id="titulo-bloqueo-400">Error 400 — Sesión caducada</h2>
+            <p id="texto-bloqueo-400">
+                La sesión caducó o la petición fue rechazada (Error 400). La pantalla queda bloqueada hasta que la reinicies manualmente.
+            </p>
+            <div class="acciones-bloqueo">
+                <button type="button" id="btn-reiniciar-pantalla" class="btn-primario">
+                    Reiniciar pantalla
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagina-principal">
+        <main class="container" id="app-contenedor">
+            <div id="mensaje-interfaz" class="alerta oculto" role="alert" aria-live="polite"></div>
+
+            <section id="vista-catalogo">
+                <div class="barra-sesion">
+                    <span id="info-usuario"></span>
+                    <div class="acciones-sesion">
+                        <button type="button" id="btn-logout" class="btn-peligro">
+                            Cerrar sesión
+                        </button>
+                    </div>
+                </div>
+
+                <h2>Catálogo de maquetas</h2>
+                <div id="lista-productos" class="grid-productos"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script/api.js"></script>
+    <script src="script/catalogo.js"></script>
+</body>
+</html>
